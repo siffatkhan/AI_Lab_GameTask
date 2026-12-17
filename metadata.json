@@ -1,0 +1,8 @@
+{
+  "name": "Metro Sprint",
+  "description": "Procedural 3D city traffic racer with automatic acceleration, manual braking, lane switching, and distance tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
